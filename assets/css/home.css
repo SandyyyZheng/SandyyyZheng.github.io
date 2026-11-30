@@ -269,6 +269,7 @@ html[data-theme="dark"] .academic-home {
 .academic-home #about,
 .academic-home #research,
 .academic-home #news,
+.academic-home #service,
 .academic-home #misc { scroll-margin-top: 100px; }
 
 .academic-home .sidebar {
@@ -414,12 +415,13 @@ html[data-theme="dark"] .academic-home {
 .academic-home .news-list li { display: grid; grid-template-columns: 82px minmax(0, 1fr); gap: 15px; padding: 14px 0; }
 .academic-home .news-list time { padding-top: 2px; color: var(--global-text-color-light); font-size: 14px; font-variant-numeric: tabular-nums; }
 .academic-home .news-list p { margin: 0; font-size: 16px; line-height: 1.75; }
+.academic-home .service-content,
 .academic-home .misc-content { padding-top: 18px; font-size: 16px; }
 .academic-home .site-last-updated { max-width: 1184px; margin-top: 24px; padding: 0 32px; font-size: 13px; }
 
 /* Small scrapbook details; keep the existing content grid and type scale. */
 .academic-home .page__content h2 { border-bottom-style: dashed; }
-.academic-home #news-heading::before {
+.academic-home .page__content > section:nth-of-type(even) > h2::before {
   border-radius: 50%;
   background: var(--home-tag-bg);
   transform: none;
@@ -526,7 +528,7 @@ html[data-theme="dark"] .academic-home {
   .academic-home .page .scroll-fade.is-in-view,
   .academic-home .page .scroll-fade:focus-within { opacity: 1; }
   .academic-home .page__content h2 { --home-marker-tilt: -12deg; }
-  .academic-home #news-heading { --home-marker-tilt: 0deg; }
+  .academic-home .page__content > section:nth-of-type(even) > h2 { --home-marker-tilt: 0deg; }
   .academic-home .page__content h2.is-arriving::before { animation: home-marker-settle 520ms ease-out; }
   .academic-home .research-visual,
   .academic-home .research-authorship,

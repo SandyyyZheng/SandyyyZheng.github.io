@@ -17,6 +17,9 @@ main:
   - title: "News"
     url: /#news
 
+  - title: "Service"
+    url: /#service
+
   - title: "Misc"
     url: /#misc
 

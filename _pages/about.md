@@ -33,6 +33,13 @@ Previously, I earned my B.Eng. in Information Security at Hefei University of Te
   </ul>
 </section>
 
+<section class="home-service" id="service" aria-labelledby="service-heading">
+  <h2 id="service-heading">Service</h2>
+  <div class="service-content">
+    <p>Reviewer, ACL ARR (Oct 2026)</p>
+  </div>
+</section>
+
 <section class="home-misc" id="misc" aria-labelledby="misc-heading">
   <h2 id="misc-heading">Miscellaneous</h2>
   <!-- Replace the placeholder below with your own text, links, or lists. -->
